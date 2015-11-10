@@ -4,9 +4,6 @@ The Add Data widget allows users of the application to add layers from the iMAP 
 
 ![Add Data Widget Open](https://raw.githubusercontent.com/wiki/mdgio/WAB/addDataOpen.PNG)
 
-![Add Data Widget in Panel](https://raw.githubusercontent.com/wiki/mdgio/WAB/addDataPanel.PNG)
-
-
 :bulb: It can be customized through the developer version of the web app builder to point to another either a local or external JSON file.  The code for the layers just needs to be set up in the following pattern:
 
 ```javascript
@@ -26,3 +23,6 @@ The Add Data widget allows users of the application to add layers from the iMAP 
     }]
   }
 ```
+
+
+![Add Data Widget in Panel](https://raw.githubusercontent.com/wiki/mdgio/WAB/addDataPanel.PNG)

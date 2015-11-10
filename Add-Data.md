@@ -2,7 +2,7 @@
 
 The Add Data widget allows users of the application to add layers from the iMAP server (or other layers through customization).  Once the layers are added to the map, users can turn on popups through the Layer List widget and identify locations.
 
-:bulb: It can be customized through the developer version of the web app builder to point to another either local or external JSON file.  The code for the layers just needs to be set up in the following pattern:
+:bulb: It can be customized through the developer version of the web app builder to point to another either a local or external JSON file.  The code for the layers just needs to be set up in the following pattern:
 
 ```javascript
   {

@@ -10,13 +10,13 @@ The Add Data widget allows users of the application to add layers from the iMAP 
     "id" : "root",
     "children" : [{
         "name" : "Agriculture",
-        "id" : "Agriculture",
-        "url" : "http://geodata.md.gov/imap/rest/services/Agriculture/",
+        "id" :   "Agriculture",
+        "url" :  "http://geodata.md.gov/imap/rest/services/Agriculture/",
         "children" : [{
-            "name" : "MD_AgriculturalDesignations",
-            "id" : "MD_AgriculturalDesignations",
-            "url" : "http://geodata.md.gov/imap/rest/services/Agriculture/MD_AgriculturalDesignations/MapServer/",
-            "type" : "MapServer"
+            "name" :  "MD_AgriculturalDesignations",
+            "id" :    "MD_AgriculturalDesignations",
+            "url" :   "http://geodata.md.gov/imap/rest/services/Agriculture/MD_AgriculturalDesignations/MapServer/",
+            "type" :  "MapServer"
         }]
     }]
   }
